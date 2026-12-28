@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Removed the note file (b0e8df4)
 - Fixed SIOCGSTAMP warning - https://wiki.gentoo.org/wiki/Linux_headers_5.2_porting_notes/SIOCGSTAMP Fixed strncpy warning for gcc 9 - https://github.com/intel/openlldp/pull/27 (9e07ca4)
 - implemented publishing error frames (dc4fc01)

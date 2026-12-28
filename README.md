@@ -1,6 +1,8 @@
 MQTT2CAN
 ========
 
+**Documentation:** <https://docs.vscp.org/>
+
 MQTT messaging gateway for SocketCAN 
 
 Example for bridging CAN traffic
